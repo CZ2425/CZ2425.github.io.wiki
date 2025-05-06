@@ -1,1 +1,1 @@
-# 
+# Info about coding(continued)
